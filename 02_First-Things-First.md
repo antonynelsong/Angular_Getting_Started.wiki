@@ -22,7 +22,7 @@
 > * "TypeScript: Getting Started"
 
 ## Installing What We Need
-**Editor**
+### Editor
 * Visual Studio (VS) Code
 > * Created by Microsoft
 > * Runs in Linux, Windows, and OS X
