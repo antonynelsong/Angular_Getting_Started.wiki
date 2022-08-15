@@ -96,6 +96,8 @@
 * The Angular CLI is included in the package.json file, so it was installed locally for the Angular project. That allows us to use the CLI to launch the application with `npm start`, which executes ng serve using the locally installed version of the Angular CLI.
 * To use the `ng` command directly, we need to install it globally.
 * Cmd prompt:  `npm install ‑g @angular/cli`.
+![image](https://user-images.githubusercontent.com/101117180/184665139-38e8fc79-80bc-4518-8e48-aa20a2a5da32.png)
+
 * `Ng new "projectName" --prefix pm` 
 > * E.g.` ng new apm-new --prefix pm`
 > * `--prefix` : define a prefix of pm for product management
