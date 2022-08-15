@@ -71,3 +71,11 @@
 ![image](https://user-images.githubusercontent.com/101117180/184635193-0868ce12-e62d-44f2-b252-6ce7dfb22182.png)
 
 * Boilerplate files
+
+## Setting up the Angular Application
+* Navigate down to the project folder
+> * The project folder contains the package.json file
+* Run: `npm install`
+> * To install the packages defined in the package.json file
+* Run: `npm start`
+> * To start the installed Angular application
