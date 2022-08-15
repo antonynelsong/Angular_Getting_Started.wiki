@@ -32,7 +32,7 @@
  > > * Syntax checking
  > > * Refactorings
 * It's FREE
-> * https://code.visualstudio.com/
+* https://code.visualstudio.com/
 * Pluralsight Course
 > * "Visual Studio Code"
 
@@ -45,3 +45,27 @@
 > > * We can type commands such as npm install, some library name.
 > > * Npm will locate the specified library in the repository and install it on your local machine in a subfolder of the current folder named mode_modules
 > > * The npm command‑line utility can also execute scripts to perform tasks, such as running our application
+* https://nodejs.org/en/download
+
+![image](https://user-images.githubusercontent.com/101117180/184634258-def8124c-4b43-455d-a928-885ee3a5303b.png)
+
+### package.json
+* define a package.json file that lists each package we need for our Angular application
+> * Angular
+> > * Framework and libraries
+> * Angular CLI
+> > * Command line interface for Angular
+> * TypeScript
+> > * Programming language
+> * Testing tools, linters, etc.
+* Can specify the desired version of each package
+* npm to use the package.json file to install all of the defined packages along with their dependencies
+* In the package.json file, the list of packages is divided into two parts
+> * Dependencies
+> > * Packages required for development and deployment
+> * devDependencies
+> > * Packages only required for development
+
+![image](https://user-images.githubusercontent.com/101117180/184635193-0868ce12-e62d-44f2-b252-6ce7dfb22182.png)
+
+* Boilerplate files
