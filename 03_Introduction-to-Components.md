@@ -18,3 +18,5 @@ Component is a view defined in a template, its associated code defined with the 
 * It provides additional information about the component to Angular.
 * It is this metadata that defines this class as an Angular component.
 * The metadata is defined with a decorator. A decorator is a function that adds metadata to a class
+
+![image](https://user-images.githubusercontent.com/101117180/184668816-22997786-ad96-4ee4-8106-1005b4992eaf.png)
