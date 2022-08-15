@@ -46,6 +46,8 @@
 > > * Npm will locate the specified library in the repository and install it on your local machine in a subfolder of the current folder named mode_modules
 > > * The npm command‑line utility can also execute scripts to perform tasks, such as running our application
 * https://nodejs.org/en/download
+* Package will be downloaded to node_modules
+* check the npm version using` npm -v`
 
 ![image](https://user-images.githubusercontent.com/101117180/184634258-def8124c-4b43-455d-a928-885ee3a5303b.png)
 
