@@ -71,7 +71,7 @@
 
 ![image](https://user-images.githubusercontent.com/101117180/184635193-0868ce12-e62d-44f2-b252-6ce7dfb22182.png)
 
-* Boilerplate files
+* Boilerplate files(E.g. package.json)
 
 ## Setting up the Angular Application
 * Navigate down to the project folder
@@ -91,3 +91,13 @@
 
 * by default, Angular does not support Internet Explorer or IE
 * Ctrl + C  & Exit
+
+## Creating an Angular Application Using the Angular CLI
+* The Angular CLI is included in the package.json file, so it was installed locally for the Angular project. That allows us to use the CLI to launch the application with npm start, which executes ng serve using the locally installed version of the Angular CLI.
+* To use the `ng` command directly, we need to install it globally.
+* Cmd prompt:  `npm install ‑g @angular/cli`.
+* `Ng new "projectName" --prefix pm` 
+> * E.g.` ng new apm-new --prefix pm`
+> * `--prefix` : define a prefix of pm for product management
+* `code`
+> * To open the project in VS Code
