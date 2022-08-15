@@ -63,7 +63,7 @@
 * Can specify the desired version of each package
 * npm to use the package.json file to install all of the defined packages along with their dependencies
 * In the package.json file, the list of packages is divided into two parts
-> * Dependencies
+> * dependencies
 > > * Packages required for development and deployment
 > * devDependencies
 > > * Packages only required for development
