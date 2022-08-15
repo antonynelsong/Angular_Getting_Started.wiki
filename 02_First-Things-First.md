@@ -20,3 +20,14 @@
 > * https://www.typescriptlang.org/play
 * Pluralsight Course
 > * "TypeScript: Getting Started"
+
+## Installing What We Need
+**Editor**
+* Visual Studio (VS) Code
+> * Created by Microsoft
+> * Runs in Linux, Windows, and OS X
+> * Has numerous features that support TypeScript
+> > > * Auto-completion
+> > > * Intellisense
+> > > * Syntax checking
+> > > * Refactorings
