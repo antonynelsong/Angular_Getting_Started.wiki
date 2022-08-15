@@ -93,7 +93,7 @@
 * Ctrl + C  & Exit
 
 ## Creating an Angular Application Using the Angular CLI
-* The Angular CLI is included in the package.json file, so it was installed locally for the Angular project. That allows us to use the CLI to launch the application with npm start, which executes ng serve using the locally installed version of the Angular CLI.
+* The Angular CLI is included in the package.json file, so it was installed locally for the Angular project. That allows us to use the CLI to launch the application with `npm start`, which executes ng serve using the locally installed version of the Angular CLI.
 * To use the `ng` command directly, we need to install it globally.
 * Cmd prompt:  `npm install ‑g @angular/cli`.
 * `Ng new "projectName" --prefix pm` 
