@@ -27,7 +27,11 @@
 > * Created by Microsoft
 > * Runs in Linux, Windows, and OS X
 > * Has numerous features that support TypeScript
-> > > * Auto-completion
-> > > * Intellisense
-> > > * Syntax checking
-> > > * Refactorings
+ > > * Auto-completion
+ > > * Intellisense
+ > > * Syntax checking
+ > > * Refactorings
+* It's FREE
+> * https://code.visualstudio.com/
+* Pluralsight Course
+> * "Visual Studio Code"
