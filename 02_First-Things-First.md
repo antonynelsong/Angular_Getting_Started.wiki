@@ -7,3 +7,16 @@
 > * The ES6 specification was renamed ES 2015 and introduced many key new features, such as classes and arrow functions
 * Transpiled
 > * E.g.  Newer JavaScript features in our code must be compiled by a tool that converts the newer JavaScript syntax to comparable older syntax before the browser executes it.
+
+## TypeScript
+* Open-source language developed by Microsoft. 
+* It is a superset of JavaScript, meaning all JavaScript is valid TypeScript
+* TypeScript code transpiles to plain JavaScript
+> * Code developed with TypeScript must be compiled and converted to comparable JavaScript syntax before the browser executes it. 
+* TypeScript is its strong typing
+> * meaning that everything has a data type
+> * Because of this, typeScript has great tooling, including inline documentation, syntax checking, code navigation, and advanced refactoring's.
+* TypeScript Playground
+> * https://www.typescriptlang.org/play
+* Pluralsight Course
+> * "TypeScript: Getting Started"
