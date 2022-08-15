@@ -35,3 +35,13 @@
 > * https://code.visualstudio.com/
 * Pluralsight Course
 > * "Visual Studio Code"
+
+### Npm
+* Node package manager
+* can think of npm as two things
+> * First it's an online registry or repository of open‑source and free libraries and packages
+> > * It contains many JavaScript packages, such as Angular, TypeScript, and Bootstrap, which is a web styling framework
+> * Second, npm is a command-line utility for interacting with that repository
+> > * We can type commands such as npm install, some library name.
+> > * Npm will locate the specified library in the repository and install it on your local machine in a subfolder of the current folder named mode_modules
+> > * The npm command‑line utility can also execute scripts to perform tasks, such as running our application
