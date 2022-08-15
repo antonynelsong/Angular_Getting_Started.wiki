@@ -1,6 +1,4 @@
 
-# Angular: Getting Started
-
 ## Introduction
 
 Angular is 
