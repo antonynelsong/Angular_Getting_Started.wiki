@@ -59,4 +59,6 @@ What is an Angular component?
 * Data service
 
 ![image](https://user-images.githubusercontent.com/101117180/184626570-02d0c467-33a3-4b4f-99eb-4be505dae89b.png)
-> > > > > > > > > > > > > > > > > > > > Sample Application Architecture 
+
+***
+
