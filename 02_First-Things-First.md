@@ -31,10 +31,11 @@
  > > * Intellisense
  > > * Syntax checking
  > > * Refactorings
-* It's FREE
-* https://code.visualstudio.com/
-* Pluralsight Course
-> * "Visual Studio Code"
+ > > * Auto Save (File -->Preferences-->Settings-->Commonly Used-->Files: Auto Save-->set to afterDelay)
+> * It's FREE
+> * https://code.visualstudio.com/
+> * Pluralsight Course
+> > * "Visual Studio Code"
 
 ### Npm
 * Node package manager
