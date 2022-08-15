@@ -79,3 +79,14 @@
 > * To install the packages defined in the package.json file
 * Run: `npm start`
 > * To start the installed Angular application
+> * `npm start = ng serve -o`
+> > * **ng** executes the Angular CLI
+> > * **serve** : CLI command (The string after the ng is the CLI command)
+> > > * The serve command builds the application and starts a local web server
+> > > * That allows us to serve up the application without deploying it
+> > * The **-o** is a command option that opens the URL in our default browser
+
+![image](https://user-images.githubusercontent.com/101117180/184641700-e2bb9d3c-08cc-44a3-8583-95fa601829c3.png)
+
+* by default, Angular does not support Internet Explorer or IE
+* Ctrl + C  & Exit
