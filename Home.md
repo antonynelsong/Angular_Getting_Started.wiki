@@ -25,13 +25,13 @@ Angular application is comprised of
 
 What is an Angular component?
 ![image](https://user-images.githubusercontent.com/101117180/184625565-a2917d78-e6ad-4fb8-8eb4-f21d7530d4d0.png)
-### Template  
+**Template ** 
 * HTML defining a view for the application
 * Everything we want to display to the user is defined in a template
 * Think of a template as your application's user interface, or UI
 * use Angular binding and directives in the HTML to power up the view
 
-### Class 
+**Class **
 * Code associated with a view
 * class is created with TypeScript
 * class contains the properties, or data elements, available for binding to the view and methods which perform actions for the view, such as responding to a button click. 
@@ -39,7 +39,7 @@ What is an Angular component?
 * The property variables hold the data to display in your UI. 
 * The methods define any logic or operations.
 
-### Metadata
+**Metadata**
 * provides additional information about the component to Angular
 * metadata is simply extra data about a component
 * It is this metadata that defines this class as an Angular component
@@ -49,7 +49,7 @@ What is an Angular component?
 ![image](https://user-images.githubusercontent.com/101117180/184625765-2bd014bd-6e07-4930-ade9-1fa9cfe0b286.png)
 
 ## Sample Application
-### Rule
+**Rule**
 * build a component for every web page
 * app component that ties our application pieces together 
 > * often has the menu, toolbars, and other application‑wide features, and it provides links to navigate to the other pages of the application
@@ -59,4 +59,4 @@ What is an Angular component?
 * Data service
 
 ![image](https://user-images.githubusercontent.com/101117180/184626570-02d0c467-33a3-4b4f-99eb-4be505dae89b.png)
-> > > > > > > > > > > > > > > > > > > > Sample Application Architecture
+> > > > > > > > > > > > > > > > > > > > Sample Application Architecture 
