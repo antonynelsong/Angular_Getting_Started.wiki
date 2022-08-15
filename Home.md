@@ -25,7 +25,8 @@ Angular application is comprised of
 
 What is an Angular component?
 ![image](https://user-images.githubusercontent.com/101117180/184625565-a2917d78-e6ad-4fb8-8eb4-f21d7530d4d0.png)
-**Template **
+
+**Template**
 * HTML defining a view for the application
 * Everything we want to display to the user is defined in a template
 * Think of a template as your application's user interface, or UI
