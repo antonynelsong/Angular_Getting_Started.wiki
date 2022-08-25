@@ -83,3 +83,5 @@ Component is a view defined in a template, its associated code defined with the 
 > * External JavaScript libraries
 
 ![image](https://user-images.githubusercontent.com/101117180/186691366-b728e2b9-057b-4a57-a31e-75441cd82579.png)
+
+## Bootstrapping Our App Component
