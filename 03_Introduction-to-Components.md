@@ -73,3 +73,13 @@ Component is a view defined in a template, its associated code defined with the 
 > * The double curly braces indicate data binding
 
 ![image](https://user-images.githubusercontent.com/101117180/186688575-0df9daf4-3727-4262-b85e-021dea705742.png)
+
+## Importing What We Need
+* Before we use an external function or class, we define where to find it
+* **import** statement
+* Allows us to use exported members from:
+> * Other files in our application
+> * Angular framework
+> * External JavaScript libraries
+
+![image](https://user-images.githubusercontent.com/101117180/186691366-b728e2b9-057b-4a57-a31e-75441cd82579.png)
